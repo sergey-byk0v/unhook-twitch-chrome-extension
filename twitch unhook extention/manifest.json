@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Twitch Clean Feed",
+  "version": "1.1",
+  "content_scripts": [
+    {
+      "matches": ["*://*.twitch.tv/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

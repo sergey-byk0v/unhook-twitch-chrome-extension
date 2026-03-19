@@ -1,0 +1,51 @@
+/* --- 1. GLOBAL UI CLEANUP --- */
+
+/* Hide the top navigation bar */
+nav.top-nav {
+    display: none !important;
+}
+
+/* --- 2. SIDEBAR CLEANUP (The surgical part) --- */
+
+/* HIDE: "Live Channels" (Recommended list you don't follow) */
+/* We target any sidebar section that contains the word "Live Channels" */
+div.side-nav-section[aria-label*="Live Channels"] {
+    display: none !important;
+}
+
+/* HIDE: "Recommended Channels" (Sometimes they use this name instead) */
+div.side-nav-section[aria-label*="Recommended Channels"],
+div[data-a-target="side-nav-recommended-channels"] {
+    display: none !important;
+}
+
+/* HIDE: "Viewers Also Watch" */
+div.side-nav-section[aria-label*="Viewers Also Watch"] {
+    display: none !important;
+}
+
+/* HIDE: "Recommended Categories" */
+div.side-nav-section[aria-label*="Recommended Categories"] {
+    display: none !important;
+}
+
+/* HIDE: Show More buttons and Sidebar footer */
+.side-nav-header, 
+.side-nav-show-more-toggle__container,
+.side-nav-footer {
+    display: none !important;
+}
+
+/* Adjust sidebar layout to start at the top */
+.side-nav {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* --- 3. HOME PAGE HIDE --- */
+
+/* Hide the main feed (Carousel/Grids) only on the home page */
+/* This works alongside the class added in content.js */
+body.hide-main-content main {
+    display: none !important;
+}
